@@ -1,0 +1,746 @@
+{
+ "epoch": {
+  "gregorian": "0622-07-19",
+  "hijri": "0001-01-01",
+  "jdn": 1948440,
+  "weekday": "Friday"
+ },
+ "from_gregorian": [
+  {
+   "candidates": [
+    {
+     "gregorian": "2025-12-31",
+     "hijri": "1447-07-11",
+     "jdn": 2461041,
+     "weekday": "Wednesday"
+    },
+    {
+     "gregorian": "2026-01-01",
+     "hijri": "1447-07-12",
+     "jdn": 2461042,
+     "weekday": "Thursday"
+    },
+    {
+     "gregorian": "2026-01-02",
+     "hijri": "1447-07-13",
+     "jdn": 2461043,
+     "weekday": "Friday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-01-01",
+    "hijri": "1447-07-12",
+    "jdn": 2461042,
+    "weekday": "Thursday"
+   },
+   "input": "2026-01-01"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2026-02-27",
+     "hijri": "1447-09-10",
+     "jdn": 2461099,
+     "weekday": "Friday"
+    },
+    {
+     "gregorian": "2026-02-28",
+     "hijri": "1447-09-11",
+     "jdn": 2461100,
+     "weekday": "Saturday"
+    },
+    {
+     "gregorian": "2026-03-01",
+     "hijri": "1447-09-12",
+     "jdn": 2461101,
+     "weekday": "Sunday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-02-28",
+    "hijri": "1447-09-11",
+    "jdn": 2461100,
+    "weekday": "Saturday"
+   },
+   "input": "2026-02-28"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2026-03-19",
+     "hijri": "1447-09-30",
+     "jdn": 2461119,
+     "weekday": "Thursday"
+    },
+    {
+     "gregorian": "2026-03-20",
+     "hijri": "1447-10-01",
+     "jdn": 2461120,
+     "weekday": "Friday"
+    },
+    {
+     "gregorian": "2026-03-21",
+     "hijri": "1447-10-02",
+     "jdn": 2461121,
+     "weekday": "Saturday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-03-20",
+    "hijri": "1447-10-01",
+    "jdn": 2461120,
+    "weekday": "Friday"
+   },
+   "input": "2026-03-20"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2026-06-14",
+     "hijri": "1447-12-28",
+     "jdn": 2461206,
+     "weekday": "Sunday"
+    },
+    {
+     "gregorian": "2026-06-15",
+     "hijri": "1447-12-29",
+     "jdn": 2461207,
+     "weekday": "Monday"
+    },
+    {
+     "gregorian": "2026-06-16",
+     "hijri": "1447-12-30",
+     "jdn": 2461208,
+     "weekday": "Tuesday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-06-15",
+    "hijri": "1447-12-29",
+    "jdn": 2461207,
+    "weekday": "Monday"
+   },
+   "input": "2026-06-15"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2026-08-31",
+     "hijri": "1448-03-17",
+     "jdn": 2461284,
+     "weekday": "Monday"
+    },
+    {
+     "gregorian": "2026-09-01",
+     "hijri": "1448-03-18",
+     "jdn": 2461285,
+     "weekday": "Tuesday"
+    },
+    {
+     "gregorian": "2026-09-02",
+     "hijri": "1448-03-19",
+     "jdn": 2461286,
+     "weekday": "Wednesday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-09-01",
+    "hijri": "1448-03-18",
+    "jdn": 2461285,
+    "weekday": "Tuesday"
+   },
+   "input": "2026-09-01"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2026-12-13",
+     "hijri": "1448-07-03",
+     "jdn": 2461388,
+     "weekday": "Sunday"
+    },
+    {
+     "gregorian": "2026-12-14",
+     "hijri": "1448-07-04",
+     "jdn": 2461389,
+     "weekday": "Monday"
+    },
+    {
+     "gregorian": "2026-12-15",
+     "hijri": "1448-07-05",
+     "jdn": 2461390,
+     "weekday": "Tuesday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-12-14",
+    "hijri": "1448-07-04",
+    "jdn": 2461389,
+    "weekday": "Monday"
+   },
+   "input": "2026-12-14"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2026-12-30",
+     "hijri": "1448-07-20",
+     "jdn": 2461405,
+     "weekday": "Wednesday"
+    },
+    {
+     "gregorian": "2026-12-31",
+     "hijri": "1448-07-21",
+     "jdn": 2461406,
+     "weekday": "Thursday"
+    },
+    {
+     "gregorian": "2027-01-01",
+     "hijri": "1448-07-22",
+     "jdn": 2461407,
+     "weekday": "Friday"
+    }
+   ],
+   "day": {
+    "gregorian": "2026-12-31",
+    "hijri": "1448-07-21",
+    "jdn": 2461406,
+    "weekday": "Thursday"
+   },
+   "input": "2026-12-31"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2024-02-28",
+     "hijri": "1445-08-18",
+     "jdn": 2460369,
+     "weekday": "Wednesday"
+    },
+    {
+     "gregorian": "2024-02-29",
+     "hijri": "1445-08-19",
+     "jdn": 2460370,
+     "weekday": "Thursday"
+    },
+    {
+     "gregorian": "2024-03-01",
+     "hijri": "1445-08-20",
+     "jdn": 2460371,
+     "weekday": "Friday"
+    }
+   ],
+   "day": {
+    "gregorian": "2024-02-29",
+    "hijri": "1445-08-19",
+    "jdn": 2460370,
+    "weekday": "Thursday"
+   },
+   "input": "2024-02-29"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "2025-02-28",
+     "hijri": "1446-08-29",
+     "jdn": 2460735,
+     "weekday": "Friday"
+    },
+    {
+     "gregorian": "2025-03-01",
+     "hijri": "1446-09-01",
+     "jdn": 2460736,
+     "weekday": "Saturday"
+    },
+    {
+     "gregorian": "2025-03-02",
+     "hijri": "1446-09-02",
+     "jdn": 2460737,
+     "weekday": "Sunday"
+    }
+   ],
+   "day": {
+    "gregorian": "2025-03-01",
+    "hijri": "1446-09-01",
+    "jdn": 2460736,
+    "weekday": "Saturday"
+   },
+   "input": "2025-03-01"
+  },
+  {
+   "candidates": [
+    {
+     "gregorian": "1999-12-31",
+     "hijri": "1420-09-23",
+     "jdn": 2451544,
+     "weekday": "Friday"
+    },
+    {
+     "gregorian": "2000-01-01",
+     "hijri": "1420-09-24",
+     "jdn": 2451545,
+     "weekday": "Saturday"
+    },
+    {
+     "gregorian": "2000-01-02",
+     "hijri": "1420-09-25",
+     "jdn": 2451546,
+     "weekday": "Sunday"
+    }
+   ],
+   "day": {
+    "gregorian": "2000-01-01",
+    "hijri": "1420-09-24",
+    "jdn": 2451545,
+    "weekday": "Saturday"
+   },
+   "input": "2000-01-01"
+  }
+ ],
+ "from_hijri": [
+  {
+   "day": {
+    "gregorian": "2024-03-11",
+    "hijri": "1445-09-01",
+    "jdn": 2460381,
+    "weekday": "Monday"
+   },
+   "input": "1445-09-01"
+  },
+  {
+   "day": {
+    "gregorian": "2025-03-01",
+    "hijri": "1446-09-01",
+    "jdn": 2460736,
+    "weekday": "Saturday"
+   },
+   "input": "1446-09-01"
+  },
+  {
+   "day": {
+    "gregorian": "2025-06-27",
+    "hijri": "1447-01-01",
+    "jdn": 2460854,
+    "weekday": "Friday"
+   },
+   "input": "1447-01-01"
+  },
+  {
+   "day": {
+    "gregorian": "2026-12-14",
+    "hijri": "1448-07-04",
+    "jdn": 2461389,
+    "weekday": "Monday"
+   },
+   "input": "1448-07-04"
+  },
+  {
+   "day": {
+    "gregorian": "2027-06-05",
+    "hijri": "1448-12-29",
+    "jdn": 2461562,
+    "weekday": "Saturday"
+   },
+   "input": "1448-12-29"
+  },
+  {
+   "day": {
+    "gregorian": "2026-06-16",
+    "hijri": "1447-12-30",
+    "jdn": 2461208,
+    "weekday": "Tuesday"
+   },
+   "input": "1447-12-30"
+  },
+  {
+   "day": {
+    "gregorian": "2018-09-12",
+    "hijri": "1440-01-01",
+    "jdn": 2458374,
+    "weekday": "Wednesday"
+   },
+   "input": "1440-01-01"
+  },
+  {
+   "day": {
+    "gregorian": "2077-11-16",
+    "hijri": "1500-12-29",
+    "jdn": 2479989,
+    "weekday": "Tuesday"
+   },
+   "input": "1500-12-29"
+  }
+ ],
+ "months": {
+  "gregorian_2026_12": [
+   {
+    "gregorian": "2026-12-01",
+    "hijri": "1448-06-20",
+    "jdn": 2461376,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-02",
+    "hijri": "1448-06-21",
+    "jdn": 2461377,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-03",
+    "hijri": "1448-06-22",
+    "jdn": 2461378,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2026-12-04",
+    "hijri": "1448-06-23",
+    "jdn": 2461379,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-05",
+    "hijri": "1448-06-24",
+    "jdn": 2461380,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-06",
+    "hijri": "1448-06-25",
+    "jdn": 2461381,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-07",
+    "hijri": "1448-06-26",
+    "jdn": 2461382,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-08",
+    "hijri": "1448-06-27",
+    "jdn": 2461383,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-09",
+    "hijri": "1448-06-28",
+    "jdn": 2461384,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-10",
+    "hijri": "1448-06-29",
+    "jdn": 2461385,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2026-12-11",
+    "hijri": "1448-07-01",
+    "jdn": 2461386,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-12",
+    "hijri": "1448-07-02",
+    "jdn": 2461387,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-13",
+    "hijri": "1448-07-03",
+    "jdn": 2461388,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-14",
+    "hijri": "1448-07-04",
+    "jdn": 2461389,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-15",
+    "hijri": "1448-07-05",
+    "jdn": 2461390,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-16",
+    "hijri": "1448-07-06",
+    "jdn": 2461391,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-17",
+    "hijri": "1448-07-07",
+    "jdn": 2461392,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2026-12-18",
+    "hijri": "1448-07-08",
+    "jdn": 2461393,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-19",
+    "hijri": "1448-07-09",
+    "jdn": 2461394,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-20",
+    "hijri": "1448-07-10",
+    "jdn": 2461395,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-21",
+    "hijri": "1448-07-11",
+    "jdn": 2461396,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-22",
+    "hijri": "1448-07-12",
+    "jdn": 2461397,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-23",
+    "hijri": "1448-07-13",
+    "jdn": 2461398,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-24",
+    "hijri": "1448-07-14",
+    "jdn": 2461399,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2026-12-25",
+    "hijri": "1448-07-15",
+    "jdn": 2461400,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-26",
+    "hijri": "1448-07-16",
+    "jdn": 2461401,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-27",
+    "hijri": "1448-07-17",
+    "jdn": 2461402,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-28",
+    "hijri": "1448-07-18",
+    "jdn": 2461403,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-29",
+    "hijri": "1448-07-19",
+    "jdn": 2461404,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-30",
+    "hijri": "1448-07-20",
+    "jdn": 2461405,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-31",
+    "hijri": "1448-07-21",
+    "jdn": 2461406,
+    "weekday": "Thursday"
+   }
+  ],
+  "hijri_1448_07": [
+   {
+    "gregorian": "2026-12-11",
+    "hijri": "1448-07-01",
+    "jdn": 2461386,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-12",
+    "hijri": "1448-07-02",
+    "jdn": 2461387,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-13",
+    "hijri": "1448-07-03",
+    "jdn": 2461388,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-14",
+    "hijri": "1448-07-04",
+    "jdn": 2461389,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-15",
+    "hijri": "1448-07-05",
+    "jdn": 2461390,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-16",
+    "hijri": "1448-07-06",
+    "jdn": 2461391,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-17",
+    "hijri": "1448-07-07",
+    "jdn": 2461392,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2026-12-18",
+    "hijri": "1448-07-08",
+    "jdn": 2461393,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-19",
+    "hijri": "1448-07-09",
+    "jdn": 2461394,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-20",
+    "hijri": "1448-07-10",
+    "jdn": 2461395,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-21",
+    "hijri": "1448-07-11",
+    "jdn": 2461396,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-22",
+    "hijri": "1448-07-12",
+    "jdn": 2461397,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-23",
+    "hijri": "1448-07-13",
+    "jdn": 2461398,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-24",
+    "hijri": "1448-07-14",
+    "jdn": 2461399,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2026-12-25",
+    "hijri": "1448-07-15",
+    "jdn": 2461400,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2026-12-26",
+    "hijri": "1448-07-16",
+    "jdn": 2461401,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2026-12-27",
+    "hijri": "1448-07-17",
+    "jdn": 2461402,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2026-12-28",
+    "hijri": "1448-07-18",
+    "jdn": 2461403,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2026-12-29",
+    "hijri": "1448-07-19",
+    "jdn": 2461404,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2026-12-30",
+    "hijri": "1448-07-20",
+    "jdn": 2461405,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2026-12-31",
+    "hijri": "1448-07-21",
+    "jdn": 2461406,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2027-01-01",
+    "hijri": "1448-07-22",
+    "jdn": 2461407,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2027-01-02",
+    "hijri": "1448-07-23",
+    "jdn": 2461408,
+    "weekday": "Saturday"
+   },
+   {
+    "gregorian": "2027-01-03",
+    "hijri": "1448-07-24",
+    "jdn": 2461409,
+    "weekday": "Sunday"
+   },
+   {
+    "gregorian": "2027-01-04",
+    "hijri": "1448-07-25",
+    "jdn": 2461410,
+    "weekday": "Monday"
+   },
+   {
+    "gregorian": "2027-01-05",
+    "hijri": "1448-07-26",
+    "jdn": 2461411,
+    "weekday": "Tuesday"
+   },
+   {
+    "gregorian": "2027-01-06",
+    "hijri": "1448-07-27",
+    "jdn": 2461412,
+    "weekday": "Wednesday"
+   },
+   {
+    "gregorian": "2027-01-07",
+    "hijri": "1448-07-28",
+    "jdn": 2461413,
+    "weekday": "Thursday"
+   },
+   {
+    "gregorian": "2027-01-08",
+    "hijri": "1448-07-29",
+    "jdn": 2461414,
+    "weekday": "Friday"
+   },
+   {
+    "gregorian": "2027-01-09",
+    "hijri": "1448-07-30",
+    "jdn": 2461415,
+    "weekday": "Saturday"
+   }
+  ]
+ }
+}
