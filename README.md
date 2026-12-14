@@ -2,6 +2,9 @@
 
 Project 7 of 100. The idea: **modules**.
 
+Live page: https://hamza44ahmed55.github.io/07-hijri-date-converter/ (the same converter in the
+browser, in Arabic and English, for a phone).
+
 A bank in Aswan prints the statement date in Hijri, the rent contract prints it in Gregorian, and
 the ministry form asks for both on the same line. Converting by hand is arithmetic on a calendar
 nobody carries in their head, and the month names do not line up: Rajab 1448 is not "July 2026",
